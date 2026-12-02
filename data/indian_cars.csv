@@ -1,0 +1,119 @@
+make,model,engine_cc,cylinders,power_bhp,kerb_weight_kg,fuel,transmission,gears,mileage_kmpl
+Maruti,Alto 800,796,3,47,730,Petrol,Manual,5,22.05
+Maruti,Alto K10,998,3,66,760,Petrol,Manual,5,24.39
+Maruti,Alto K10 AMT,998,3,66,770,Petrol,Automatic,5,24.90
+Maruti,Alto K10 CNG,998,3,56,850,CNG,Manual,5,33.85
+Maruti,S-Presso,998,3,66,770,Petrol,Manual,5,24.76
+Maruti,Celerio,998,3,66,820,Petrol,Manual,5,25.24
+Maruti,Celerio AMT,998,3,66,830,Petrol,Automatic,5,26.68
+Maruti,Celerio CNG,998,3,56,900,CNG,Manual,5,35.60
+Maruti,Wagon R 1.0,998,3,66,810,Petrol,Manual,5,24.35
+Maruti,Wagon R 1.2,1197,4,89,860,Petrol,Manual,5,23.56
+Maruti,Wagon R 1.2 AMT,1197,4,89,870,Petrol,Automatic,5,24.43
+Maruti,Wagon R CNG,998,3,56,900,CNG,Manual,5,34.05
+Maruti,Swift 2018,1197,4,82,880,Petrol,Manual,5,21.21
+Maruti,Swift DualJet 2021,1197,4,89,875,Petrol,Manual,5,23.20
+Maruti,Swift DualJet 2021 AMT,1197,4,89,890,Petrol,Automatic,5,23.76
+Maruti,Swift 2024,1197,3,81,905,Petrol,Manual,5,24.80
+Maruti,Swift 2024 AMT,1197,3,81,920,Petrol,Automatic,5,25.75
+Maruti,Swift Diesel 2018,1248,4,74,960,Diesel,Manual,5,28.40
+Maruti,Swift 2024 CNG,1197,3,69,1000,CNG,Manual,5,32.85
+Maruti,Dzire 2021,1197,4,89,900,Petrol,Manual,5,22.41
+Maruti,Dzire 2021 AMT,1197,4,89,915,Petrol,Automatic,5,22.61
+Maruti,Dzire 2024,1197,3,81,920,Petrol,Manual,5,24.79
+Maruti,Dzire 2024 AMT,1197,3,81,935,Petrol,Automatic,5,25.71
+Maruti,Baleno 2022,1197,4,89,920,Petrol,Manual,5,22.35
+Maruti,Baleno 2022 AMT,1197,4,89,935,Petrol,Automatic,5,22.94
+Maruti,Baleno CNG,1197,4,76,1000,CNG,Manual,5,30.61
+Maruti,Ignis,1197,4,82,850,Petrol,Manual,5,20.89
+Maruti,Ertiga 2022,1462,4,102,1150,Petrol,Manual,5,20.51
+Maruti,Ertiga 2022 AT,1462,4,102,1170,Petrol,Automatic,6,20.30
+Maruti,Ertiga CNG,1462,4,87,1230,CNG,Manual,5,26.11
+Maruti,Brezza 2022,1462,4,102,1100,Petrol,Manual,5,17.38
+Maruti,Brezza 2022 AT,1462,4,102,1120,Petrol,Automatic,6,19.80
+Maruti,Ciaz,1462,4,104,1010,Petrol,Manual,5,20.65
+Maruti,Ciaz AT,1462,4,104,1030,Petrol,Automatic,4,20.04
+Maruti,Grand Vitara Smart Hybrid,1462,4,102,1205,Petrol,Manual,5,21.11
+Maruti,Fronx 1.2,1197,4,89,975,Petrol,Manual,5,21.79
+Maruti,Fronx 1.0 Turbo,998,3,99,1015,Petrol,Manual,5,21.50
+Maruti,XL6,1462,4,102,1150,Petrol,Manual,5,20.97
+Maruti,Eeco,1197,4,80,940,Petrol,Manual,5,19.71
+Maruti,Jimny,1462,4,103,1210,Petrol,Manual,5,16.94
+Hyundai,Grand i10 Nios,1197,4,82,940,Petrol,Manual,5,20.70
+Hyundai,i20 1.2,1197,4,82,1030,Petrol,Manual,5,20.35
+Hyundai,i20 1.2 IVT,1197,4,87,1060,Petrol,Automatic,1,19.65
+Hyundai,i20 1.0 Turbo DCT,998,3,118,1100,Petrol,Automatic,7,20.25
+Hyundai,i20 Diesel,1493,4,99,1150,Diesel,Manual,6,25.20
+Hyundai,Venue 1.2,1197,4,82,1120,Petrol,Manual,5,17.52
+Hyundai,Venue 1.0 Turbo iMT,998,3,118,1150,Petrol,Manual,6,18.15
+Hyundai,Venue Diesel,1493,4,114,1250,Diesel,Manual,6,23.40
+Hyundai,Creta 1.5 Petrol,1497,4,113,1250,Petrol,Manual,6,16.80
+Hyundai,Creta 1.5 IVT,1497,4,113,1280,Petrol,Automatic,1,17.40
+Hyundai,Creta Diesel,1493,4,114,1350,Diesel,Manual,6,21.40
+Hyundai,Creta Diesel AT,1493,4,114,1380,Diesel,Automatic,6,18.50
+Hyundai,Verna 1.5,1497,4,113,1150,Petrol,Manual,6,18.60
+Hyundai,Verna 1.5 Turbo DCT,1482,4,158,1250,Petrol,Automatic,7,20.60
+Hyundai,Aura 1.2,1197,4,82,930,Petrol,Manual,5,20.50
+Hyundai,Aura CNG,1197,4,68,1020,CNG,Manual,5,28.00
+Hyundai,Exter,1197,4,82,960,Petrol,Manual,5,19.40
+Hyundai,Exter CNG,1197,4,68,1050,CNG,Manual,5,27.10
+Hyundai,Alcazar Diesel AT,1493,4,114,1600,Diesel,Automatic,6,18.10
+Hyundai,Tucson Diesel AT,1997,4,184,1750,Diesel,Automatic,8,18.00
+Kia,Sonet 1.2,1197,4,82,1100,Petrol,Manual,5,18.40
+Kia,Sonet Diesel,1493,4,114,1250,Diesel,Manual,6,24.10
+Kia,Seltos 1.5,1497,4,113,1250,Petrol,Manual,6,17.00
+Kia,Seltos Diesel AT,1493,4,114,1380,Diesel,Automatic,6,18.00
+Kia,Seltos 1.5 Turbo DCT,1482,4,158,1350,Petrol,Automatic,7,17.90
+Kia,Carens 1.5,1497,4,113,1350,Petrol,Manual,6,15.70
+Kia,Carens Diesel,1493,4,114,1450,Diesel,Manual,6,21.30
+Kia,Carnival Diesel AT,2151,4,190,2100,Diesel,Automatic,8,14.85
+Tata,Tiago,1199,3,84,970,Petrol,Manual,5,19.01
+Tata,Tiago AMT,1199,3,84,985,Petrol,Automatic,5,19.43
+Tata,Tiago CNG,1199,3,72,1080,CNG,Manual,5,26.49
+Tata,Tigor,1199,3,84,1015,Petrol,Manual,5,19.28
+Tata,Tigor CNG,1199,3,72,1110,CNG,Manual,5,26.49
+Tata,Altroz,1199,3,87,1036,Petrol,Manual,5,19.33
+Tata,Altroz Diesel,1497,4,89,1150,Diesel,Manual,5,23.64
+Tata,Altroz Turbo,1199,3,108,1060,Petrol,Manual,5,18.50
+Tata,Punch,1199,3,87,1000,Petrol,Manual,5,20.09
+Tata,Punch AMT,1199,3,87,1010,Petrol,Automatic,5,18.80
+Tata,Nexon Petrol,1199,3,118,1200,Petrol,Manual,6,17.44
+Tata,Nexon Diesel,1497,4,113,1300,Diesel,Manual,6,23.23
+Tata,Harrier,1956,4,168,1675,Diesel,Manual,6,16.80
+Tata,Harrier AT,1956,4,168,1710,Diesel,Automatic,6,14.60
+Tata,Safari,1956,4,168,1760,Diesel,Manual,6,16.30
+Mahindra,XUV300 Petrol,1197,3,108,1250,Petrol,Manual,6,17.00
+Mahindra,XUV300 Diesel,1497,4,115,1320,Diesel,Manual,6,20.10
+Mahindra,XUV700 Petrol,1999,4,197,1750,Petrol,Manual,6,13.00
+Mahindra,XUV700 Diesel AT,2184,4,182,1850,Diesel,Automatic,6,16.00
+Mahindra,Scorpio-N Diesel,2184,4,173,1900,Diesel,Manual,6,15.40
+Mahindra,Scorpio-N Petrol AT,1997,4,200,1850,Petrol,Automatic,6,12.10
+Mahindra,Thar Diesel,2184,4,130,1750,Diesel,Manual,6,15.20
+Mahindra,Thar Petrol AT,1997,4,150,1700,Petrol,Automatic,6,12.40
+Mahindra,Bolero,1493,3,75,1615,Diesel,Manual,5,16.00
+Honda,Amaze,1199,4,89,920,Petrol,Manual,5,18.60
+Honda,Amaze CVT,1199,4,89,945,Petrol,Automatic,1,18.30
+Honda,Amaze Diesel,1498,4,99,1035,Diesel,Manual,5,24.70
+Honda,City,1498,4,119,1110,Petrol,Manual,6,17.80
+Honda,City CVT,1498,4,119,1130,Petrol,Automatic,1,18.40
+Honda,City Diesel,1498,4,99,1175,Diesel,Manual,6,24.10
+Honda,Elevate,1498,4,119,1210,Petrol,Manual,6,15.31
+Honda,Elevate CVT,1498,4,119,1240,Petrol,Automatic,1,16.92
+Honda,WR-V,1199,4,89,1080,Petrol,Manual,5,16.50
+Toyota,Glanza,1197,4,89,935,Petrol,Manual,5,22.35
+Toyota,Glanza AMT,1197,4,89,950,Petrol,Automatic,5,22.94
+Toyota,Hyryder Neo Drive,1462,4,102,1200,Petrol,Manual,5,21.12
+Toyota,Innova Crysta,2393,4,148,2000,Diesel,Manual,5,13.50
+Toyota,Fortuner Diesel AT,2755,4,201,2200,Diesel,Automatic,6,14.20
+Renault,Kwid 1.0,999,3,67,750,Petrol,Manual,5,22.00
+Renault,Kwid 1.0 AMT,999,3,67,765,Petrol,Automatic,5,22.50
+Renault,Triber,999,3,71,950,Petrol,Manual,5,19.00
+Renault,Kiger Turbo,999,3,99,1050,Petrol,Manual,5,20.50
+Nissan,Magnite 1.0,999,3,71,950,Petrol,Manual,5,19.35
+Nissan,Magnite Turbo CVT,999,3,99,1050,Petrol,Automatic,1,17.70
+Skoda,Slavia 1.0 TSI,999,3,114,1150,Petrol,Manual,6,19.47
+Skoda,Slavia 1.5 TSI DSG,1498,4,148,1260,Petrol,Automatic,7,19.36
+Skoda,Kushaq 1.0 TSI,999,3,114,1200,Petrol,Manual,6,19.76
+Volkswagen,Virtus 1.0 TSI AT,999,3,114,1200,Petrol,Automatic,6,18.12
+MG,Hector Petrol,1451,4,141,1550,Petrol,Manual,6,13.80
+MG,Astor,1498,4,108,1300,Petrol,Manual,5,15.43
